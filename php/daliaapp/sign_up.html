@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Sign Up</title>
+</head>
+<body>
+    <h2>Test Sign Up Form</h2>
+    <form action="sign_up.php" method="POST">
+        Username: <input type="text" name="username" required><br><br>
+        Gender: <input type="text" name="gender"><br><br>
+        Date of Birth: <input type="date" name="dob"><br><br>
+        Location: <input type="text" name="location"><br><br>
+        Phone: <input type="text" name="phone"><br><br>
+        Email: <input type="email" name="email" required><br><br>
+        Password: <input type="password" name="password" required><br><br>
+        Role: 
+        <select name="role">
+            <option value="customer">Customer</option>
+            <option value="owner">Owner</option>
+        </select><br><br>
+        <input type="submit" value="Sign Up">
+    </form>
+</body>
+</html>
